@@ -1,0 +1,15 @@
+Test set, threshold 0.5
+  correct          100 / 100
+  false positives  0 / 50 clean images
+  false negatives  0 / 50 hidden images
+
+Unpadded messages: how much hidden data is needed to be caught
+  hidden bytes   caught
+           128   3 / 50
+           512   45 / 50
+          1024   47 / 50
+          2048   49 / 50
+          4096   50 / 50
+          8192   50 / 50
+         16384   50 / 50
+         32768   50 / 50
